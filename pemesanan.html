@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Form pemesanan paket katering CateringKu.">
+  <title>CateringKu | Pemesanan</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header"><nav class="navbar container" aria-label="Navigasi utama">
+    <a class="brand" href="index.html"><span class="brand-mark">CK</span> CateringKu</a>
+    <button class="nav-toggle" aria-label="Buka navigasi" aria-expanded="false">☰</button>
+    <ul class="nav-links"><li><a href="index.html">Beranda</a></li><li><a href="menu.html">Menu Paket</a></li><li><a class="active" href="pemesanan.html">Pemesanan</a></li><li><a href="riwayat.html">Riwayat</a></li></ul>
+  </nav></header>
+
+  <main class="container page-main">
+    <section class="page-heading"><span class="eyebrow">Pesan dengan mudah</span><h1>Form pemesanan katering</h1><p>Lengkapi informasi di bawah ini untuk mencatat pesanan Anda.</p></section>
+    <div class="order-layout">
+      <form id="order-form" class="form-card" novalidate>
+        <div class="form-section"><h2>01. Informasi pelanggan</h2>
+          <div class="form-grid">
+            <div class="field full"><label for="customer-name">Nama lengkap <span>*</span></label><input id="customer-name" name="customerName" type="text" placeholder="Masukkan nama lengkap" required minlength="3"><small class="error" id="name-error"></small></div>
+            <div class="field"><label for="customer-phone">Nomor WhatsApp <span>*</span></label><input id="customer-phone" name="phone" type="tel" placeholder="08xxxxxxxxxx" required><small class="error" id="phone-error"></small></div>
+            <div class="field"><label for="customer-email">Email (opsional)</label><input id="customer-email" name="email" type="email" placeholder="nama@email.com"><small class="error" id="email-error"></small></div>
+            <div class="field full"><label for="customer-address">Alamat pengiriman <span>*</span></label><textarea id="customer-address" name="address" rows="3" placeholder="Nama jalan, nomor rumah, kelurahan, kecamatan..." required></textarea><small class="error" id="address-error"></small></div>
+          </div>
+        </div>
+        <div class="form-section"><h2>02. Detail pesanan</h2>
+          <div class="form-grid">
+            <div class="field full"><label for="package-select">Pilih paket katering <span>*</span></label><select id="package-select" required><option value="">Pilih paket</option></select><small class="field-hint" id="package-hint">Harga akan menyesuaikan paket yang dipilih.</small></div>
+            <div class="field"><label for="portion-count">Jumlah porsi <span>*</span></label><input id="portion-count" type="number" min="1" max="500" value="10" required><small class="error" id="portion-error"></small></div>
+            <div class="field"><label for="delivery-date">Tanggal pengiriman <span>*</span></label><input id="delivery-date" type="date" required><small class="error" id="date-error"></small></div>
+            <div class="field"><label for="delivery-time">Waktu pengiriman <span>*</span></label><select id="delivery-time" required><option value="">Pilih waktu</option><option>08.00 - 10.00</option><option>10.00 - 12.00</option><option>12.00 - 14.00</option><option>14.00 - 16.00</option><option>16.00 - 18.00</option></select></div>
+            <div class="field full"><label for="order-note">Catatan tambahan</label><textarea id="order-note" rows="2" placeholder="Contoh: tidak pedas, sambal dipisah, dan lainnya."></textarea></div>
+          </div>
+        </div>
+        <div class="form-actions"><button class="btn btn-primary" type="submit">Simpan Pesanan <span>→</span></button><p class="muted small-text">Tanda (*) wajib diisi. Pesanan disimpan di browser ini.</p></div>
+      </form>
+      <aside class="summary-card"><span class="eyebrow">Ringkasan biaya</span><h2>Pesanan Anda</h2><div class="summary-line"><span>Paket</span><strong id="summary-package">Belum dipilih</strong></div><div class="summary-line"><span>Harga per porsi</span><strong id="summary-price">Rp0</strong></div><div class="summary-line"><span>Jumlah porsi</span><strong id="summary-portions">10</strong></div><div class="summary-total"><span>Estimasi total</span><strong id="summary-total">Rp0</strong></div><p class="summary-note">*Total merupakan estimasi berdasarkan paket dan jumlah porsi.</p></aside>
+    </div>
+  </main>
+
+  <footer class="site-footer"><div class="container footer-inner"><a class="brand brand-light" href="index.html"><span class="brand-mark">CK</span> CateringKu</a><p>© 2026 CateringKu.</p></div></footer>
+  <script src="js/data.js"></script><script src="js/app.js"></script><script src="js/pemesanan.js"></script>
+</body>
+</html>

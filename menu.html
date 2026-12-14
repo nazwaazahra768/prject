@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Lihat pilihan paket katering CateringKu.">
+  <title>CateringKu | Menu Paket</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header"><nav class="navbar container" aria-label="Navigasi utama">
+    <a class="brand" href="index.html"><span class="brand-mark">CK</span> CateringKu</a>
+    <button class="nav-toggle" aria-label="Buka navigasi" aria-expanded="false">☰</button>
+    <ul class="nav-links"><li><a href="index.html">Beranda</a></li><li><a class="active" href="menu.html">Menu Paket</a></li><li><a href="pemesanan.html">Pemesanan</a></li><li><a href="riwayat.html">Riwayat</a></li></ul>
+  </nav></header>
+
+  <main class="container page-main">
+    <section class="page-heading"><span class="eyebrow">Menu CateringKu</span><h1>Pilih paket favorit Anda</h1><p>Temukan pilihan hidangan yang sesuai dengan kebutuhan dan acara Anda.</p></section>
+    <section class="menu-tools" aria-label="Pencarian dan filter paket">
+      <label class="search-box"><span>⌕</span><input type="search" id="search-menu" placeholder="Cari nama paket atau menu..." aria-label="Cari paket katering"></label>
+      <select id="category-filter" aria-label="Filter kategori"><option value="Semua">Semua kategori</option><option value="Harian">Harian</option><option value="Acara">Acara</option><option value="Kantor">Kantor</option></select>
+      <select id="sort-price" aria-label="Urutkan harga"><option value="default">Urutkan harga</option><option value="low">Harga terendah</option><option value="high">Harga tertinggi</option></select>
+    </section>
+    <p id="menu-count" class="muted result-count"></p>
+    <section id="menu-packages" class="package-grid" aria-live="polite"></section>
+  </main>
+
+  <footer class="site-footer"><div class="container footer-inner"><a class="brand brand-light" href="index.html"><span class="brand-mark">CK</span> CateringKu</a><p>© 2026 CateringKu.</p></div></footer>
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="js/data.js"></script><script src="js/app.js"></script><script src="js/menu.js"></script>
+</body>
+</html>
